@@ -1,0 +1,310 @@
+/* BuildexNow brand kit page — tokens live in index.css, used verbatim here. */
+
+:root {
+  --bk-display: clamp(38px, 5vw, 64px);
+  --bk-h1: clamp(32px, 4vw, 48px);
+  --bk-h2: clamp(24px, 3vw, 32px);
+  --bk-body: 18px;
+  --bk-caption: 14px;
+}
+
+.bk-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.bk-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.bk-logo-card {
+  min-height: 320px;
+  margin: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+}
+
+.bk-logo-card--dark { background: var(--surface-1); }
+.bk-logo-card--paper { background: var(--paper); border-color: transparent; }
+
+.bk-logo-card figcaption {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.bk-logo-card--paper figcaption { color: var(--paper-dim); }
+
+.bk-logo-card img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.bk-logo-card__mark {
+  max-width: 200px;
+  align-self: center;
+}
+
+.bk-rules {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.bk-rules > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bk-rules strong {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.bk-rules span {
+  color: var(--text-dim);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.bk-band { background: var(--canvas-deep); }
+
+.bk-core-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.bk-core {
+  min-height: 250px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-md);
+}
+
+.bk-core--outlined { border: 1px solid var(--line); }
+
+.bk-core__name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.bk-core strong {
+  margin-top: auto;
+  font-size: clamp(28px, 3vw, 40px);
+  letter-spacing: -0.03em;
+}
+
+.bk-core__role {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.bk-chips {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.bk-chip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--surface-1);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.bk-chip:hover,
+.bk-chip:focus-visible {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+
+.bk-chip__swatch {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.bk-chip__hex { flex: 1; text-align: left; }
+
+.bk-note {
+  margin: 24px 0 0;
+  color: var(--text-dim);
+  font-size: 15px;
+}
+
+.bk-type { border-top: 1px solid var(--line); }
+
+.bk-type__row {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) 280px;
+  align-items: baseline;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.bk-type__label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.bk-type__sample {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.bk-type__spec {
+  color: var(--text-faint);
+  font-size: 12px;
+  text-align: right;
+}
+
+.bk-serif {
+  margin: 48px 0 0;
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.1;
+}
+
+.bk-serif span {
+  margin-left: 12px;
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 14px;
+}
+
+.bk-download {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px;
+  margin-bottom: 32px;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--r-lg);
+  background: var(--surface-1);
+}
+
+.bk-download h3 {
+  margin: 14px 0 6px;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.bk-download p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.bk-boards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.bk-board {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface-1);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.bk-board:hover,
+.bk-board:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.bk-board img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.bk-board > span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.bk-board em {
+  color: var(--accent);
+  font-size: 12px;
+  font-style: normal;
+  letter-spacing: 0.12em;
+}
+
+.bk-board svg { margin-left: auto; }
+
+@media (max-width: 1024px) {
+  .bk-logo-grid,
+  .bk-core-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bk-chips { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bk-type__row { grid-template-columns: 130px minmax(0, 1fr); }
+  .bk-type__spec { grid-column: 2; text-align: left; }
+}
+
+@media (max-width: 680px) {
+  .bk-logo-grid,
+  .bk-core-grid,
+  .bk-rules,
+  .bk-boards { grid-template-columns: minmax(0, 1fr); }
+  .bk-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bk-logo-card { min-height: 240px; }
+  .bk-core { min-height: 210px; }
+  .bk-type__row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .bk-type__spec { grid-column: 1; }
+  .bk-serif span { display: block; margin: 10px 0 0; }
+}

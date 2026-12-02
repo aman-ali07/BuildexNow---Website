@@ -36,6 +36,7 @@ const PAGES = [
   { route: '/blog/', dir: 'blog', title: 'Blog - BuildexNow', description: 'Insights, guides and practical advice from the BuildexNow team.' },
   { route: '/invoice-generator/', dir: 'invoice-generator', title: 'Free Invoice Generator Online – BuildexNow', description: 'A free, print-ready invoice generator. Nothing is uploaded or stored.' },
   { route: '/seo-checker/', dir: 'seo-checker', title: 'Free SEO Checker Tool – Analyze Your Website | BuildexNow', description: 'A quick, honest checklist for the SEO fundamentals you control.' },
+  { route: '/brand-kit/', dir: 'brand-kit', title: 'BuildexNow Brand Kit | Logo, Colour, Type & UI', description: 'The BuildexNow identity in one place: mark, colour, type and interface rules, with a free FigCraft source file.' },
   ...SERVICE_SLUGS.map((slug) => ({
     route: `/${slug}/`, dir: slug,
     title: ({

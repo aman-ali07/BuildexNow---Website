@@ -14,6 +14,7 @@ import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
 import LegalPage from './pages/LegalPage';
 import { InvoiceGeneratorPage, SeoCheckerPage } from './pages/ToolPages';
+import BrandKitPage from './pages/BrandKitPage';
 import { BLOG_POSTS } from './data/blog-posts';
 import { LEGAL_PAGES } from './data/pages';
 import { PageHero, CtaBand } from './components/PageShell';
@@ -42,6 +43,7 @@ function RouteView() {
   if (route === '/blog/' || route === '/blog') return <BlogPage />;
   if (route === '/invoice-generator/' || route === '/invoice-generator') return <InvoiceGeneratorPage />;
   if (route === '/seo-checker/' || route === '/seo-checker') return <SeoCheckerPage />;
+  if (route === '/brand-kit/' || route === '/brand-kit') return <BrandKitPage />;
 
   if (trimmed.startsWith('/blog/')) {
     const slug = trimmed.replace('/blog/', '');

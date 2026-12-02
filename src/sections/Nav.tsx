@@ -16,6 +16,7 @@ const DROPDOWNS: Record<string, { label: string; href: string }[]> = {
     { label: 'Free SEO Checker', href: '/seo-checker/' },
     { label: 'Invoice Generator', href: '/invoice-generator/' },
     { label: 'Blog', href: '/blog/' },
+    { label: 'Brand Kit', href: '/brand-kit/' },
   ],
 };
 
@@ -57,16 +58,16 @@ function useActiveSection() {
 }
 
 function Brand() {
-  // The reference nav uses its own logo lockup (lime mark + light "BuildexNow"
-  // wordmark) served as a transparent PNG, not a hand-built SVG/text approximation.
+  // The approved brand lockup (lime mark + white "Buildex" and lime "Now")
+  // is served as a transparent PNG, not an SVG/text approximation.
   return (
     <a className="brand" href="/" aria-label="BuildexNow — home">
       <img
         className="brand-logo"
-        src="/assets/ref/buildexnow-lockup.png"
+        src="/assets/brand/buildexnow-lockup.png"
         alt="BuildexNow"
-        width={344}
-        height={71}
+        width={1766}
+        height={349}
       />
     </a>
   );
