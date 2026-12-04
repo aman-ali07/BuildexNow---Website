@@ -25,7 +25,7 @@ export default function LegalPage({ slug }: { slug: string }) {
             </div>
           ))}
           <p style={{ marginTop: 36, color: 'var(--text-faint)', fontSize: 13 }}>
-            Last updated {new Date().getFullYear()}. Have a question? Write to buildexnow@gmail.com.
+            Last updated {new Date().getFullYear()}. Have a question? Write to hello@buildexnow.in.
           </p>
         </div>
       </section>

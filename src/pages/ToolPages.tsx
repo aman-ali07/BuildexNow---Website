@@ -8,7 +8,7 @@ type InvoiceState = {
 };
 
 const EMPTY_INVOICE: InvoiceState = {
-  from: 'BuildexNow', fromEmail: 'buildexnow@gmail.com', to: '',
+  from: 'BuildexNow', fromEmail: 'hello@buildexnow.in', to: '',
   item: 'Product design & development', qty: '1', rate: '0', tax: '0', notes: 'Payment due within 14 days.',
 };
 

@@ -178,7 +178,7 @@ export const LEGAL_PAGES: Record<string, { title: string; sections: { heading: s
       { heading: 'Engagements', body: 'The scope, timeline, fees and responsibilities for any project are agreed in a separate written proposal or agreement. Nothing on this page forms part of that agreement.' },
       { heading: 'Intellectual property', body: 'Unless otherwise agreed in writing, materials published on this site remain the property of BuildexNow. Work created for a client is governed by the terms of that client agreement.' },
       { heading: 'Changes', body: 'We may update these terms as the site and our services evolve. The current version is always the one published here.' },
-      { heading: 'Contact', body: `Questions about these terms can be sent to buildexnow@gmail.com.` },
+      { heading: 'Contact', body: `Questions about these terms can be sent to hello@buildexnow.in.` },
     ],
   },
   'privacy-policy': {
@@ -187,7 +187,7 @@ export const LEGAL_PAGES: Record<string, { title: string; sections: { heading: s
       { heading: 'What we collect', body: 'When you contact us through this site, we receive the details you choose to send — typically your name, email address and the content of your message. We do not sell personal information.' },
       { heading: 'How we use it', body: 'We use those details to respond to your enquiry and to manage any engagement that follows. We keep them only as long as they are useful for that purpose.' },
       { heading: 'Analytics', body: 'We prefer privacy-friendly, aggregate measurement and avoid intrusive tracking. If analytics are enabled, they are used to understand overall site usage rather than to profile individuals.' },
-      { heading: 'Your choices', body: 'You can ask us what information we hold about you, request a correction, or ask us to delete it by writing to buildexnow@gmail.com.' },
+      { heading: 'Your choices', body: 'You can ask us what information we hold about you, request a correction, or ask us to delete it by writing to hello@buildexnow.in.' },
     ],
   },
   'cookies': {

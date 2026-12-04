@@ -12,7 +12,14 @@ import {
   Wrench,
 } from 'lucide-react';
 
-export const CONTACT_EMAIL = 'buildexnow@gmail.com';
+export const CONTACT_EMAIL = 'hello@buildexnow.in';
+export const MEETING_URL = 'https://cal.id/buildexnow/';
+
+export const OWNER = {
+  name: 'Aman Ali',
+  role: 'Creative Director & Founder',
+  location: 'India',
+} as const;
 
 export const NAV_LINKS = [
   { label: 'Services', href: '/#services', menu: true },

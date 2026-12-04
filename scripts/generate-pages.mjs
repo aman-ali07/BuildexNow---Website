@@ -30,7 +30,7 @@ const titleCase = (slug) => slug.split('-').map((w) => ACRONYMS[w] || w.charAt(0
 const PAGES = [
   { route: '/', dir: '.', title: 'BuildexNow — Creative Intelligence in Every Pixel', description: 'BuildexNow is a web design, branding and creative agency in Kanpur, Uttar Pradesh offering subscription-based services and transparent pricing for businesses.' },
   { route: '/contact/', dir: 'contact', title: 'Contact BuildexNow | Digital Marketing Agency in Kanpur', description: 'Tell us what you are building and we will find the right way forward.' },
-  { route: '/work/', dir: 'work', title: 'Our Work | Web Design, Branding & Marketing Projects | BuildexNow', description: 'Original interface studies and product explorations from BuildexNow.' },
+  { route: '/work/', dir: 'work', title: 'Our Work | Web Design, Branding & Marketing Projects | BuildexNow', description: 'Websites, branding, social media, ads, SEO and mobile app projects delivered by BuildexNow for ambitious brands.' },
   { route: '/pricing/', dir: 'pricing', title: 'Digital Marketing & Web Design Pricing in Kanpur | BuildexNow', description: 'Clear scopes and honest conversations about product work.' },
   { route: '/about/', dir: 'about', title: 'About BuildexNow | Digital Marketing Agency in Kanpur, Uttar Pradesh', description: 'A digital product and technology studio for people building what comes next.' },
   { route: '/blog/', dir: 'blog', title: 'Blog - BuildexNow', description: 'Insights, guides and practical advice from the BuildexNow team.' },
